@@ -288,7 +288,7 @@ sources in `docs/softwarex_requirements.md`.
   runtime); limitations as section 4.3; reproducibility and data
   statement; funding, competing interest and generative-AI declaration
   as unnumbered sections (state: next list).
-- Build checks (`results/tables/07_manuscript_checks.md`): 3249 words in
+- Build checks (`results/tables/07_manuscript_checks.md`): 3287 words in
   the main sections (limit 4000), 6 pages of running text when figures and
   tables are removed (limit 6; `docs/softwarex_requirements.md`, "Reading
   of the page limit"), 4 figures (limit 6), abstract 111 words, 6 keywords,
