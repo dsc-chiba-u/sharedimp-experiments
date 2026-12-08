@@ -161,7 +161,7 @@ exact_perf <- perf[perf$parity_class == "exact", ]
 Nr & Code metadata description & Metadata \\
 \midrule
 C1 & Current code version & v`r reg("version_r", sub(" @.*$", "", envv("R", "sharedimp (R)")), "results/summary/01_environment/environment.csv")` (both packages) \\
-C2 & Permanent link to code/repository used for this code version & \url{https://github.com/dsc-chiba-u/sharedimp-r} (commit \texttt{`r reg("commit_r", short(PIN[["SHAREDIMP_R_COMMIT"]]), "config/pins.env")`}); \url{https://github.com/dsc-chiba-u/sharedimp-py} (commit \texttt{`r reg("commit_py", short(PIN[["SHAREDIMP_PY_COMMIT"]]), "config/pins.env")`}) \\
+C2 & Permanent link to code/repository used for this code version & R: \url{https://github.com/dsc-chiba-u/sharedimp-r}, release \texttt{v0.1.0}, \url{https://doi.org/10.5281/zenodo.24989316} \cite{sharedimp_r}. Python: \url{https://github.com/dsc-chiba-u/sharedimp-py}, release \texttt{v0.1.0}, \url{https://doi.org/10.5281/zenodo.24220840} \cite{sharedimp_py} \\
 C3 & Legal code license & MIT \\
 C4 & Code versioning system used & git \\
 C5 & Software code languages, tools and services used & R, Python; GitHub Actions, Docker \\
@@ -239,10 +239,10 @@ Parallel execution & separate function (R) & argument (Python); none (R) \\
 
 ## Sample code snippets
 
-The packages are installed from GitHub. The listings run the same analysis in both languages, with a learner that has a unique solution and explicit splits (`fold` holds one label per row), so that the results can be compared.
+The packages are installed from CRAN and PyPI. The listings run the same analysis in both languages, with a learner that has a unique solution and explicit splits (`fold` holds one label per row), so that the results can be compared.
 
 ```r
-# install: pak::pak("dsc-chiba-u/sharedimp-r")
+# install: install.packages("sharedimp")
 res <- sharedimp::shared_importance(x, y, learner = "linear",
                                     metric = "rmse", resamples = fold)
 res$importance                  # one row per feature
@@ -250,7 +250,7 @@ sharedimp::fold_results(res)    # one row per feature and split
 ```
 
 ```python
-# install: pip install git+https://github.com/dsc-chiba-u/sharedimp-py.git
+# install: pip install sharedimp
 from sklearn.linear_model import LinearRegression
 from sklearn.model_selection import PredefinedSplit
 from sharedimp import shared_importance
@@ -357,7 +357,7 @@ Only the linear-regression variant is implemented. Dependence that is not linear
 
 # Reproducibility and data availability {#sec:repro .unnumbered}
 
-The experiments, their configuration, the recorded results and the source of this manuscript are in \url{https://github.com/dsc-chiba-u/sharedimp-experiments}. The workflows run with Snakemake `r reg("snakemake", envv("host", "Snakemake"), "results/summary/01_environment/environment.csv")` [@molder2021snakemake] and Singularity `r reg("singularity", sub("^singularity version ", "", envv("host", "Singularity")), "results/summary/01_environment/environment.csv")` [@kurtzer2017singularity] inside container images pinned by digest; every number in this article is read from the recorded results when the manuscript is built. The reference UMFI code is not redistributed; it is fetched at the cited commits when the comparison is run. No new data were collected: the three public data sets are available from the UCI Machine Learning Repository under CC BY 4.0, and the prepared files, their checksums and the simulated data are in the repository.
+The experiments, their configuration, the recorded results and the source of this manuscript are in \url{https://github.com/dsc-chiba-u/sharedimp-experiments}. The workflows run with Snakemake `r reg("snakemake", envv("host", "Snakemake"), "results/summary/01_environment/environment.csv")` [@molder2021snakemake] and Singularity `r reg("singularity", sub("^singularity version ", "", envv("host", "Singularity")), "results/summary/01_environment/environment.csv")` [@kurtzer2017singularity] inside container images pinned by digest. The experiments used commit \texttt{`r reg("commit_r", short(PIN[["SHAREDIMP_R_COMMIT"]]), "config/pins.env")`} of the R package and commit \texttt{`r reg("commit_py", short(PIN[["SHAREDIMP_PY_COMMIT"]]), "config/pins.env")`} of the Python package, which precede the archived releases 0.1.0 [@sharedimp_r; @sharedimp_py]; between these commits and the releases only documentation, packaging metadata and release automation were changed, and the experiments were not repeated with the released versions. Every number in this article is read from the recorded results when the manuscript is built. The reference UMFI code is not redistributed; it is fetched at the cited commits when the comparison is run. No new data were collected: the three public data sets are available from the UCI Machine Learning Repository under CC BY 4.0, and the prepared files, their checksums and the simulated data are in the repository.
 
 # Funding {-}
 

@@ -1,6 +1,6 @@
 # Submission checklist (SoftwareX)
 
-State on **2026-12-08**. "Done" means done and checked in this repository;
+State on **2026-12-09**. "Done" means done and checked in this repository;
 anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 `docs/manuscript_review.md`, `docs/softwarex_requirements.md`.
 
@@ -55,7 +55,14 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 
 - [x] Package commits and image digests pinned in `config/pins.env`;
   workflow 01 verifies them against the registry.
-- [x] The manuscript identifies the code by commit (Table 1, C2).
+- [x] Both packages released as 0.1.0: CRAN, PyPI, GitHub release
+  `v0.1.0`, Zenodo version DOIs (R 10.5281/zenodo.24989316, Python
+  10.5281/zenodo.24220840); all four checked on 2026-12-09.
+- [x] Table 1 (C2) and the references carry the releases and DOIs; the
+  installation commands use CRAN and PyPI; the reproducibility statement
+  names the pinned commits the experiments ran with and states that the
+  releases differ from them in documentation, packaging metadata and
+  release automation only.
 - [x] The PDF is rebuilt from a clean commit by
   `bash scripts/07_manuscript.sh --forceall`.
 
@@ -80,16 +87,12 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 - [ ] Two GitHub repositories in C2 (the template speaks of one); license
   files are not named `Licence.txt`.
 
-## To do, in this order (none started)
+## To do
 
-1. [ ] **CRAN**: submit the R package.
-2. [ ] **PyPI**: publish the Python package.
-3. [ ] **GitHub Releases**: tagged release of both packages (no tag exists).
-4. [ ] **Zenodo DOI** for the releases (no DOI exists; none is cited).
-5. [ ] **Code metadata and references**: update C1 and C2 of Table 1 and
-   add the software references with the DOIs; if the released commits
-   differ from `config/pins.env`, update the pins and re-run the workflows,
-   or state that the experiments used the pinned commits.
-6. [ ] **Final PDF**: rebuild with workflow 07; no `TO BE COMPLETED` left
+1. [ ] **Final PDF**: rebuild with workflow 07; no `TO BE COMPLETED` left
    (`author_items` = 0); limits re-checked; pages read by the authors.
-7. [ ] **Submission**: cover letter, highlights if required, upload.
+2. [ ] **Submission**: cover letter, highlights if required, upload.
+
+Not done and not planned unless the authors want it: repeating the
+experiments with the released versions (no executable code differs from the
+pinned commits).

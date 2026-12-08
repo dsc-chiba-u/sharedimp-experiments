@@ -350,12 +350,17 @@ what is not: `docs/submission_checklist.md`).
    de-duplicated data are the sensitivity analysis; the limitations state
    that the origin of the repeated rows is unknown; the scores under random
    folds are not a main result. No further data-set search.
-3. Code version: no release tag and no DOI exist for either package; C2
-   names the commits of `config/pins.env`. The R repository has a later
-   documentation-only commit (`4632626`). Order fixed by the author: CRAN,
-   PyPI, GitHub Releases, Zenodo DOI, then update of Table 1 and the
-   references, then submission. None of these was done; until then the
-   manuscript identifies the code by commit.
+3. Releases (verified on 2026-12-09 from the package repositories, the
+   Zenodo records, CRAN and PyPI): both packages are released as 0.1.0 on
+   CRAN and PyPI, tagged `v0.1.0` on GitHub and archived on Zenodo
+   (R: 10.5281/zenodo.24989316, concept 10.5281/zenodo.24989315; Python:
+   10.5281/zenodo.24220840, concept 10.5281/zenodo.24220839). The tags are
+   later commits (`0fddcba`, `194a7ef`) than the pinned commits the
+   experiments ran with (`cf2e1cc`, `bacc5d8`); the differences are
+   documentation (including one roxygen comment in `R/learners.R`),
+   packaging metadata and release automation, no executable code. The
+   experiments were not repeated with the released versions; the
+   manuscript says so and cites the version DOIs.
 4. Two GitHub repositories in the metadata table (the template speaks of
    one); license files are not named `Licence.txt`.
 5. Page count: the running text is exactly at six pages in `preprint, 3p`
@@ -444,6 +449,5 @@ what is not: `docs/submission_checklist.md`).
 ## Next
 
 `docs/submission_checklist.md`: funding and competing-interest statements
-from the authors; proof-reading; CRAN, PyPI, GitHub Releases and Zenodo DOI
-in that order; update of the code metadata and references; submission files
-(cover letter, highlights if required).
+from the authors; proof-reading; submission files (cover letter, highlights
+if required). The releases and DOIs exist and are in the manuscript.

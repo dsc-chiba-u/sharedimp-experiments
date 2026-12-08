@@ -228,5 +228,5 @@ and the instructions of the corresponding author.
 | Acknowledgements | no section | optional in the template; none in the earlier manuscript; no fact to state | settled |
 | Author contributions (CRediT) | none | not in the template, not in the earlier manuscript; not verified whether the Guide for Authors asks for it | to be checked with the Guide |
 | Multiclass example | Maternal Health Risk, 1014 rows, group-aware folds; de-duplicated data as sensitivity analysis; unknown origin of the repeated rows in the limitations | decision of the author | settled |
-| Release tag, DOI | none; code identified by commit | order fixed by the author: CRAN, PyPI, GitHub Releases, Zenodo DOI, then metadata and references, then submission | not done (`docs/submission_checklist.md`) |
+| Release tag, DOI | C2: release `v0.1.0` and version DOI of each package, both cited; installation from CRAN and PyPI; reproducibility statement names the pinned commits and says how they differ from the releases | releases made by the author; tags, Zenodo records, CRAN and PyPI checked on 2026-12-09 | settled; experiments not repeated with the released versions (no executable code differs) |
 | Two repositories in C2, licence file name, page format | see `docs/softwarex_requirements.md` | – | open |

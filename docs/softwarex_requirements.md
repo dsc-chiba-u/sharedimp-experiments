@@ -60,8 +60,8 @@ Nothing in this file is filled in from memory.
 | Software metadata table (S rows) | not in the current templates; the LaTeX template ends with an empty heading "Current executable software version" | T | not included |
 | Repository | "It is mandatory to publicly share the code"; "We only accept GitHub repositories within Metadata Tables"; the repository must have "a well-documented README.md file, and a Licence.txt file" | T | two GitHub repositories (R and Python) in C2; both have README.md; license files are `LICENSE` / `LICENSE.md`, **not** `Licence.txt` (see open points) |
 | License | "one of the pre-approved licenses listed in the Guide for Authors, such as Apache License, GNU General Public License (GPL) or MIT License" | T | MIT |
-| Version | C1 "For example: v42"; C4 versioning system | T | v0.1.0, git; no tag exists (see open points) |
-| DOI of the code | not required by the templates; "If the software repository you used supplied a DOI or another Persistent IDentifier (PID), please add a reference for your software here" | T | none exists, none cited |
+| Version | C1 "For example: v42"; C4 versioning system | T | v0.1.0, git; tag `v0.1.0` in both repositories |
+| DOI of the code | not required by the templates; "If the software repository you used supplied a DOI or another Persistent IDentifier (PID), please add a reference for your software here" | T | Zenodo version DOIs of both packages in C2 and in the references (`sharedimp_r`, `sharedimp_py`) |
 | References | numbered, in order of citation; LaTeX: `elsarticle` with `elsarticle-num` | T | `elsarticle-num` via natbib |
 | LaTeX class | template: `\documentclass[preprint,12pt,a4paper]{elsarticle}` | T | `preprint, 3p` through `rticles::elsevier_article`, as in the earlier submission [P]; switching is a one-line change of `classoption` |
 | Acknowledgements | optional ("Optionally thank people and institutes you need to acknowledge") | T | no section (nothing to state; none in the earlier submission) |
@@ -82,7 +82,7 @@ cover letter, submission checklist).
 | five sections | yes, same titles | mandatory | yes, same titles |
 | Impact subsections | three | free | four (the fourth is Limitations, asked for by the reviewers of [P]) |
 | metadata table | C1–C8, placed before section 1 | "Required Metadata", before the text | same |
-| repository in C2 | one GitHub repository; a Zenodo DOI for the companion repository | GitHub only | two GitHub repositories with commits; no DOI exists |
+| repository in C2 | one GitHub repository; a Zenodo DOI for the companion repository | GitHub only | two GitHub repositories, release `v0.1.0` and Zenodo DOI of each |
 | author block | three authors, emails, two affiliations, footnote | authors, affiliations, email | two authors (the first and third of [P]), emails, one affiliation, footnote as in [P] |
 | after the conclusions | Funding; Declaration of competing interest; Declaration of generative AI…; References | Acknowledgements (optional); References | Reproducibility and data availability; Funding; the two declarations; References |
 | length | 8 pages in total with one figure | 6 pages excluding metadata, tables, figures, references; 4000 words | see next section |
@@ -125,12 +125,11 @@ take more pages; the word limit, which has priority, is met with a margin
    should be asked of the editorial office.
 2. **License file name.** The template asks for `Licence.txt`; the package
    repositories have `LICENSE` (Python) and `LICENSE` + `LICENSE.md` (R).
-3. **No release tag and no DOI.** C1 gives v0.1.0 and C2 the commits the
-   experiments were run with (`config/pins.env`). Order fixed by the
-   author (2026-12-08): CRAN, PyPI, GitHub Releases, Zenodo DOI, then
-   update of Table 1 (C1, C2) and of the references, then submission. None
-   of these exists yet and none is cited. The R repository has one later,
-   documentation-only commit (`4632626`, specification §8.2).
+3. **Releases and experiments.** C2 gives release `v0.1.0` and the Zenodo
+   version DOI of each package (checked on 2026-12-09). The experiments ran
+   with earlier commits (`config/pins.env`); the releases differ from them
+   in documentation, packaging metadata and release automation only, and
+   the reproducibility statement says so.
 4. **Funding and competing interest** are the two statements still marked
    in the text; authors, affiliation, emails and the generative-AI
    declaration are settled (`docs/manuscript_review.md`, section 4).
@@ -151,4 +150,5 @@ take more pages; the word limit, which has priority, is met with a margin
 | `pedregosa2011scikit` | citation metadata of the JMLR page |
 | `tidymodels` | citation file of the CRAN package |
 | `uci_concrete`, `uci_wdbc`, `uci_maternal` | UCI API (creators, year, DOI); the DOIs resolve to the data-set pages |
+| `sharedimp_r`, `sharedimp_py` | Zenodo API records 24989316 and 24220840 (DOI, concept DOI, title, version v0.1.0, creator, license), 2026-12-09 |
 | `umfi_r`, `umfi_python` | the repositories at the commits of `config/pins.env`; author of the R package from its DESCRIPTION; the Python repository names no author, so the account name is given; year = year of the pinned commit |
