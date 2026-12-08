@@ -21,8 +21,8 @@ follow-up studies (duplicated rows of the Maternal Health Risk data, forest
 importance under a null design) and the runtime benchmark (Phase 3), with
 figures and tables. The manuscript draft is `paper/manuscript.Rmd`; it
 builds with `bash scripts/07_manuscript.sh` and reads every number from
-`results/` (`paper/README.md`, `docs/softwarex_requirements.md`). Items the
-author must complete before submission are listed in `docs/STATUS.md`,
+`results/` (`paper/README.md`, `docs/softwarex_requirements.md`). What remains
+before submission is listed in `docs/submission_checklist.md` and `docs/STATUS.md`,
 with the current state, results and open issues.
 
 ## Layout

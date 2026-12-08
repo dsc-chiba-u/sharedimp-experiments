@@ -1,6 +1,6 @@
 # Status and open issues
 
-Last updated: 2026-11-14 (Phase 4: first draft of the manuscript). Plan: `docs/experiment_plan.md`.
+Last updated: 2026-12-08 (Phase 4: final preparation of the manuscript; `docs/submission_checklist.md`). Plan: `docs/experiment_plan.md`.
 Numbers quoted here are copied from generated files, which are authoritative;
 the file is named next to each number. Nothing here is a conclusion of the
 paper: Phase 4 decides what is reported and how.
@@ -249,7 +249,8 @@ example, with criteria committed beforehand (`docs/experiment_plan.md`, §5d).
   two top class probabilities being 4.5e-07 apart (probabilities of the two
   fits agree within 1.2e-05; `nnet::multinom` converged).
 - **Outcome: no candidate is eligible, experiment C is unchanged**, and
-  `maternal_grouped` stays the provisional multiclass example. The tolerance
+  `maternal_grouped` stays the multiclass example (confirmed by the author
+  on 2026-12-08 as the main multiclass analysis). The tolerance
   was not changed. The target `Sex` is also not the documented purpose of
   the Abalone data.
 - Workflow 04a: 9 of 10 pilot checks pass; the failed parity check is the
@@ -285,7 +286,8 @@ sources in `docs/softwarex_requirements.md`.
   validation and examples as subsections of section 3 (reference
   implementations, fold-internal effect, R–Python agreement, public data,
   runtime); limitations as section 4.3; reproducibility and data
-  statement; funding and declarations as headings to be completed.
+  statement; funding, competing interest and generative-AI declaration
+  as unnumbered sections (state: next list).
 - Build checks (`results/tables/07_manuscript_checks.md`): 3249 words in
   the main sections (limit 4000), 6 pages of running text when figures and
   tables are removed (limit 6; `docs/softwarex_requirements.md`, "Reading
@@ -328,19 +330,32 @@ sources in `docs/softwarex_requirements.md`.
 
 ### To be decided or supplied by the author before submission
 
-1. Author list, affiliations, corresponding email (C8), funding,
-   competing-interest and generative-AI declarations, acknowledgements.
-   Only the name and the affiliation address of the first author are
-   filled in (taken from the earlier manuscript `../fbrglm/paper/`); no
-   email address was written, because the repository is public and the
-   address to publish is the author's choice.
-2. Multiclass example: keep Maternal Health Risk with group-aware folds
-   (as drafted) or change it (issue 6). Adopting Abalone instead would
-   first need the agreement rule for thresholded metrics to be amended
-   (issue 16, `docs/multiclass_dataset_selection.md`, section 5).
+State on 2026-12-08 (final preparation; full list with what is done and
+what is not: `docs/submission_checklist.md`).
+
+1. **Funding and Declaration of competing interest: still
+   `TO BE COMPLETED BY THE AUTHOR`.** No record of funding exists in the
+   three sharedimp repositories, and which grants of the earlier
+   manuscript apply to this work was not confirmed; the competing-interest
+   statement needs the authors' confirmation of the present facts. Settled
+   (`docs/manuscript_review.md`, section 4): two authors (Koki Tsuyuzaki,
+   corresponding; Hiromu Nishiuchi, added on the corresponding author's
+   instruction), affiliation, contact and support email (C8), generative-AI
+   declaration; no Acknowledgements section. The package metadata
+   (`DESCRIPTION`, `CITATION.cff`, `pyproject.toml`) names only the first
+   author and a different maintainer address; the packages were not
+   changed.
+2. Multiclass example: **decided by the author.** Maternal Health Risk,
+   all 1014 rows, group-aware folds, is the main multiclass analysis; the
+   de-duplicated data are the sensitivity analysis; the limitations state
+   that the origin of the repeated rows is unknown; the scores under random
+   folds are not a main result. No further data-set search.
 3. Code version: no release tag and no DOI exist for either package; C2
    names the commits of `config/pins.env`. The R repository has a later
-   documentation-only commit (`4632626`).
+   documentation-only commit (`4632626`). Order fixed by the author: CRAN,
+   PyPI, GitHub Releases, Zenodo DOI, then update of Table 1 and the
+   references, then submission. None of these was done; until then the
+   manuscript identifies the code by commit.
 4. Two GitHub repositories in the metadata table (the template speaks of
    one); license files are not named `Licence.txt`.
 5. Page count: the running text is exactly at six pages in `preprint, 3p`
@@ -388,10 +403,10 @@ sources in `docs/softwarex_requirements.md`.
    the origin of the copies is undocumented** (`docs/maternal_duplicates.md`).
    The Phase 2 forest scores on it must not be quoted. A replacement was
    attempted on 2026-11-14 and none of five candidates met the pre-set
-   criteria (`docs/multiclass_dataset_selection.md`); `maternal_grouped`
-   is the provisional multiclass example. Open decision for the authors:
-   keep it; or adopt Abalone (`Sex`) after amending the agreement rule for
-   thresholded metrics; or screen further candidates.
+   criteria (`docs/multiclass_dataset_selection.md`). Decided by the
+   author on 2026-12-08: `maternal_grouped` is the main multiclass
+   analysis, with the de-duplicated data as sensitivity analysis; no
+   further candidates are screened.
 7. **One 5-fold split per data set.** The between-split SD shown is over 5
    splits; repeated CV was not run.
 8. **R and Python parse some 6-decimal numbers to doubles that differ in the
@@ -428,6 +443,7 @@ sources in `docs/softwarex_requirements.md`.
 
 ## Next
 
-Author's decisions listed under Phase 4; then proof-reading, a tagged
-release of both packages (and a DOI if wanted), and submission files
+`docs/submission_checklist.md`: funding and competing-interest statements
+from the authors; proof-reading; CRAN, PyPI, GitHub Releases and Zenodo DOI
+in that order; update of the code metadata and references; submission files
 (cover letter, highlights if required).

@@ -147,8 +147,9 @@ logistic models and forests).
 
 ### 1.9 Maternal Health Risk
 
-Kept as the provisional main multiclass example with group-aware folds, as
-instructed. The text now says, in this order: 452 distinct records among
+Kept as the main multiclass example with group-aware folds, as
+instructed (provisional on 2026-11-14; confirmed by the author on
+2026-12-08, section 4). The text now says, in this order: 452 distinct records among
 1014 rows; origin of the repeated rows unknown; random folds put the
 feature values of 807 assessment rows into the training rows and the
 performance estimate is optimistic for a learner that can memorize rows
@@ -188,8 +189,9 @@ all floats appear in the section that cites them (pages 3–8).
    target of that data set is the number of rings, and infant / female /
    male is not a response the measurements were collected to explain). The
    Maternal example has its own weakness (unknown origin of the repeated
-   rows). Both are stated; the decision is the author's (`docs/STATUS.md`,
-   item 2).
+   rows). Both are stated. **Decided by the author on 2026-12-08:**
+   Maternal Health Risk with group-aware folds is the main multiclass
+   analysis; no further search.
 2. **Unconditional residualization and uninformative features** (1.4,
    point 3). Reported, not solved. Whether the packages should offer the
    dependence test as an option is a design question for the package
@@ -207,17 +209,24 @@ all floats appear in the section that cites them (pages 3–8).
    It has not been proof-read by a person, and the reading of the UMFI
    article above should be confirmed by the author.
 
-## 4. Decisions and facts only the author can supply
+## 4. Author information, declarations and decisions (state on 2026-12-08)
 
-| item | state in the manuscript | what is known |
-|---|---|---|
-| Author list | one author, Koki Tsuyuzaki | `DESCRIPTION` and `CITATION.cff` of both packages name this one author. The earlier submission (`../fbrglm/paper/`) had three; not copied |
-| Affiliation | Data Science Core, Chiba University, with a footnote "to be confirmed" | address taken from the earlier submission; that manuscript also carried a second affiliation in a footnote, not copied |
-| Corresponding / support email (C8) | `TO BE COMPLETED BY THE AUTHOR` | two candidates exist: the maintainer address in the `DESCRIPTION` of sharedimp-r, and the address used in the earlier submission. Which one to print is the author's choice; none was written into this repository |
-| Funding | `TO BE COMPLETED BY THE AUTHOR` | the earlier submission lists grants; whether any of them supported this work cannot be inferred |
-| Competing interest | `TO BE COMPLETED BY THE AUTHOR` | the earlier submission used the standard Elsevier sentence ("no known competing financial interests or personal relationships…") |
-| Generative-AI declaration | placeholder plus a draft sentence | the draft describes what was actually done in this repository (workflows, drafting and revising the text with Claude Code); the author must confirm the wording and the responsibility statement |
-| Acknowledgements | placeholder, optional in the template | none in the earlier submission |
-| Release tag, DOI | none | not created in this task, as instructed |
-| Multiclass example | Maternal Health Risk, group-aware folds (provisional) | see 3.1 |
-| Two repositories in C2, licence file name, page format | see `docs/softwarex_requirements.md` | – |
+Sources compared: the earlier manuscript `../fbrglm/paper/fbrglm-softwarex.Rmd`
+(reference for form), `DESCRIPTION`, `CITATION.cff`, `pyproject.toml`,
+`LICENSE` and the git history of the two packages and of this repository,
+and the instructions of the corresponding author.
+
+| item | state in the manuscript | basis | status |
+|---|---|---|---|
+| Authors and order | Koki Tsuyuzaki (corresponding), Hiromu Nishiuchi | first author: the only person in the package metadata and in the git history of the three repositories. Second author: added on the instruction of the corresponding author (2026-12-08); not named in any sharedimp record. The third author of the earlier manuscript is not included | settled; the package metadata names one author (packages not changed) |
+| Affiliation | Data Science Core, Chiba University, for both; footnote with the first author's second affiliation (RIKEN) | as in the earlier manuscript for the same two persons; the `LICENSE` files of the packages name "Data Science Core" as copyright holder | settled |
+| Contact emails | as in the earlier manuscript for both authors | instruction to follow the earlier manuscript | settled; the maintainer address in `DESCRIPTION` of sharedimp-r and in the git history is a different address of the first author |
+| Support email (C8) | the corresponding author's address above | same | settled, same remark |
+| Funding | `TO BE COMPLETED BY THE AUTHOR` | the earlier manuscript lists JSPS KAKENHI, JST A-STEP and J-PEAKS grants; the sharedimp repositories contain no funding record, so which of them supported this work is not established | **open** |
+| Competing interest | `TO BE COMPLETED BY THE AUTHOR` | the earlier manuscript used the standard sentence ("no known competing financial interests or personal relationships…"); the present facts for the two authors were not confirmed | **open** |
+| Generative-AI declaration | final text | actual use: Claude Code (Claude Fable; co-author trailers of the commits in all three repositories) for the implementation of the packages and tests, the experiment workflows and analyses, and drafting and revising the manuscript; form of the responsibility sentence as in the earlier manuscript | settled; the authors should confirm the wording when proof-reading |
+| Acknowledgements | no section | optional in the template; none in the earlier manuscript; no fact to state | settled |
+| Author contributions (CRediT) | none | not in the template, not in the earlier manuscript; not verified whether the Guide for Authors asks for it | to be checked with the Guide |
+| Multiclass example | Maternal Health Risk, 1014 rows, group-aware folds; de-duplicated data as sensitivity analysis; unknown origin of the repeated rows in the limitations | decision of the author | settled |
+| Release tag, DOI | none; code identified by commit | order fixed by the author: CRAN, PyPI, GitHub Releases, Zenodo DOI, then metadata and references, then submission | not done (`docs/submission_checklist.md`) |
+| Two repositories in C2, licence file name, page format | see `docs/softwarex_requirements.md` | – | open |

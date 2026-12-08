@@ -50,7 +50,7 @@ Nothing in this file is filled in from memory.
 | item | requirement | source | in the manuscript |
 |---|---|---|---|
 | Sections | five mandatory main sections, in this order: 1 Motivation and significance; 2 Software description (Software architecture; Software functionalities; Sample code snippets analysis, optional); 3 Illustrative examples; 4 Impact; 5 Conclusions. "Your paper will be returned or rejected if these are missing." | T | as required; the requested extra topics are subsections (validation in 3.1–3.3, limitations in 4.3) |
-| Front matter | title "Name of your software: then a short title"; authors with affiliations, addresses, email; abstract; keywords | T | yes; author block to be confirmed |
+| Front matter | title "Name of your software: then a short title"; authors with affiliations, addresses, email; abstract; keywords | T | yes; two authors with emails, one affiliation, footnote |
 | Abstract | "ca. 100 words" | T | 111 words (workflow 07 check) |
 | Keywords | maximum of six | T (Word template) | six |
 | Length | main text (sections 1–5) "maximum six (6) pages in total (excluding metadata, tables, figures, references) with a 4000-word limit (we ask that more priority is placed on the word limit versus the page count)" | T | 3249 words (check `main_text_words`); **6 pages** from the title to the end of section 5 when figures and tables are removed (check `text_only_pages`, see "Reading of the page limit"); with figures and tables the same text ends on page 10 of 11 |
@@ -64,8 +64,8 @@ Nothing in this file is filled in from memory.
 | DOI of the code | not required by the templates; "If the software repository you used supplied a DOI or another Persistent IDentifier (PID), please add a reference for your software here" | T | none exists, none cited |
 | References | numbered, in order of citation; LaTeX: `elsarticle` with `elsarticle-num` | T | `elsarticle-num` via natbib |
 | LaTeX class | template: `\documentclass[preprint,12pt,a4paper]{elsarticle}` | T | `preprint, 3p` through `rticles::elsevier_article`, as in the earlier submission [P]; switching is a one-line change of `classoption` |
-| Acknowledgements | optional ("Optionally thank people and institutes you need to acknowledge") | T | heading present, text to be completed or removed by the author |
-| Funding, competing interest, generative-AI declaration | not in the template; present as unnumbered sections after the conclusions in the earlier submission | P | same headings, in the same order; text "TO BE COMPLETED BY THE AUTHOR" (facts of the earlier submission are not copied) |
+| Acknowledgements | optional ("Optionally thank people and institutes you need to acknowledge") | T | no section (nothing to state; none in the earlier submission) |
+| Funding, competing interest, generative-AI declaration | not in the template; present as unnumbered sections after the conclusions in the earlier submission | P | same headings, in the same order; generative-AI declaration written from the actual use; funding and competing interest still "TO BE COMPLETED BY THE AUTHOR" (`docs/manuscript_review.md`, section 4) |
 | Review model | single anonymized | D | author names in the manuscript |
 | Open access | open-access journal with an article publishing charge | D | – |
 
@@ -83,12 +83,13 @@ cover letter, submission checklist).
 | Impact subsections | three | free | four (the fourth is Limitations, asked for by the reviewers of [P]) |
 | metadata table | C1–C8, placed before section 1 | "Required Metadata", before the text | same |
 | repository in C2 | one GitHub repository; a Zenodo DOI for the companion repository | GitHub only | two GitHub repositories with commits; no DOI exists |
-| author block | three authors, emails, two affiliations, footnote | authors, affiliations, email | one author (the only one named in the packages), one affiliation, no email yet |
-| after the conclusions | Funding; Declaration of competing interest; Declaration of generative AI…; References | Acknowledgements (optional); References | Reproducibility and data availability; Acknowledgements; Funding; the two declarations; References |
+| author block | three authors, emails, two affiliations, footnote | authors, affiliations, email | two authors (the first and third of [P]), emails, one affiliation, footnote as in [P] |
+| after the conclusions | Funding; Declaration of competing interest; Declaration of generative AI…; References | Acknowledgements (optional); References | Reproducibility and data availability; Funding; the two declarations; References |
 | length | 8 pages in total with one figure | 6 pages excluding metadata, tables, figures, references; 4000 words | see next section |
 
 No conflict between [P] and [T] was found that would require departing from
-[P], except that [T] contains an Acknowledgements section, which was added.
+[P]. The Acknowledgements section of [T] is optional and is omitted, as in
+[P].
 
 ## Reading of the page limit
 
@@ -125,14 +126,14 @@ take more pages; the word limit, which has priority, is met with a margin
 2. **License file name.** The template asks for `Licence.txt`; the package
    repositories have `LICENSE` (Python) and `LICENSE` + `LICENSE.md` (R).
 3. **No release tag and no DOI.** C1 gives v0.1.0 and C2 the commits the
-   experiments were run with (`config/pins.env`). A tagged release (and, if
-   wanted, a Zenodo DOI, as for the earlier submission) would make the
-   "permanent link" exact. The R repository has one later,
+   experiments were run with (`config/pins.env`). Order fixed by the
+   author (2026-12-08): CRAN, PyPI, GitHub Releases, Zenodo DOI, then
+   update of Table 1 (C1, C2) and of the references, then submission. None
+   of these exists yet and none is cited. The R repository has one later,
    documentation-only commit (`4632626`, specification §8.2).
-4. **Author list, affiliations, corresponding email, funding,
-   declarations.** Only what could be taken from the earlier manuscript of
-   the same author (name, affiliation address) is filled in; everything
-   else is marked in the text.
+4. **Funding and competing interest** are the two statements still marked
+   in the text; authors, affiliation, emails and the generative-AI
+   declaration are settled (`docs/manuscript_review.md`, section 4).
 5. **Page count and layout.** The running text is at the six-page limit
    in the `3p` layout (see "Reading of the page limit") and well inside the
    word limit. The earlier submission was 8 pages in total with one figure;

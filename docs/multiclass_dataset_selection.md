@@ -12,7 +12,9 @@ committed (`a4b5f17`) before any candidate file was downloaded.
 
 **No candidate met all criteria. Experiment C was not changed.** The
 group-aware analysis of the Maternal Health Risk data (`maternal_grouped`,
-`docs/maternal_duplicates.md`) stays the provisional multiclass example.
+`docs/maternal_duplicates.md`) stays the multiclass example. On 2026-12-08
+the author confirmed it as the main multiclass analysis and closed the
+search; section 5 is kept as the record of the options that existed.
 
 UCI Abalone with `Sex` as response passed the eight criteria on the data
 (E1–E8) and the log-loss part of the R–Python pilot, and failed the accuracy

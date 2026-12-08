@@ -2,9 +2,13 @@
 title: "sharedimp: Cross-validated ultra-marginal feature importance with fold-internal residualization in R and Python"
 author:
   - name: "Koki Tsuyuzaki"
+    email: "koki.tsuyuzaki@gmail.com"
     affiliation: chibaDSC
     correspondingauthor: true
     footnote: 1
+  - name: "Hiromu Nishiuchi"
+    email: "hiromunishiuchi@gmail.com"
+    affiliation: chibaDSC
 address:
   - code: chibaDSC
     organization: "Data Science Core, Chiba University"
@@ -14,7 +18,7 @@ address:
     country: Japan
 footnote:
   - code: 1
-    text: "Author list, affiliations and contact address: to be confirmed by the author before submission."
+    text: "Also affiliated with the Omics AI Research Team, Advanced General Intelligence for Science Program (AGIS), RIKEN TRIP Headquarters, Wako, Japan."
 abstract: |
   Ultra-marginal feature importance (UMFI) credits a feature with all the predictive information it carries about a response, including information that correlated features also carry. The reference code of its linear-regression variant, UMFI-LR, removes dependence between features using all rows and scores a fixed tree ensemble by out-of-bag error. `sharedimp` provides UMFI-LR as a cross-validated procedure in R (tidymodels) and Python (scikit-learn): dependence removal is fitted inside each training split, the models with and without a feature are scored on the same held-out rows, and learner, metric and splits are chosen by the user. Both packages implement one written specification and, for learners with a unique solution, agreed within pre-specified numerical tolerances.
 keywords:
@@ -163,7 +167,7 @@ C4 & Code versioning system used & git \\
 C5 & Software code languages, tools and services used & R, Python; GitHub Actions, Docker \\
 C6 & Compilation requirements, operating environments and dependencies & R ($\geq$ 4.1): parsnip, rsample, yardstick, ranger, rlang, tibble (nnet for the built-in multinomial model). Python ($\geq$ 3.10): scikit-learn, NumPy, SciPy, pandas, joblib. No compilation; container images \texttt{ghcr.io/dsc-chiba-u/sharedimp-r} and \texttt{sharedimp-py} \\
 C7 & If available, link to developer documentation/manual & README and \texttt{docs/specification.md} in each repository; vignette of the R package \\
-C8 & Support email for questions & TO BE COMPLETED BY THE AUTHOR \\
+C8 & Support email for questions & koki.tsuyuzaki@gmail.com \\
 \bottomrule
 \end{tabular}
 \caption{Code metadata.}
@@ -341,7 +345,7 @@ Groups that mix R and Python can run the same analysis in either language. For l
 
 ## Limitations
 
-Only the linear-regression variant is implemented. Dependence that is not linear in the anchor remains in the representation, and the original article reports a data set on which linear regression failed to remove it [@janssen2023umfi]; features must be numeric and complete. Residualizing unconditionally gives features unrelated to the others a positive importance in small samples (Section \ref{sec:leak}). The estimates are signed and no evaluation function is forced to be non-negative, so the guarantees proved in the original article for an idealized evaluation function are not claimed for them; they are descriptive, without intervals or tests, and one five-fold split per data set was used in the examples. Agreement between the languages is established for learners with a unique solution on full-rank designs only (Section \ref{sec:parity}), and for a thresholded metric such as accuracy one observation with nearly tied class probabilities can be classified differently although the fitted probabilities agree (observed once, on a candidate data set, with probabilities agreeing within `r num("flip_prob", one(rd("04a_multiclass_pilot", "flips.csv")$largest_abs_probability_difference), "results/summary/04a_multiclass_pilot/flips.csv", how = "sci")`). With flexible learners the importance under a response independent of the features is not centred at zero, because the two models differ in their number of columns: in a small simulation its mean was `r num("null_r", nf("r", "null_p5", "baseline"), "results/summary/04c_null_forest/summary.csv", digits = 3)` in $R^2$ for the R built-in forest with five features, and `r num("null_r_padded", nf("r", "null_p5", "padded_reduced"), "results/summary/04c_null_forest/summary.csv", digits = 3)` when both models had the same number of columns, so small positive forest importances should not be read as evidence of information. Finally, the cost is $2pv$ model fits, and forest runtime was measured for small problems only.
+Only the linear-regression variant is implemented. Dependence that is not linear in the anchor remains in the representation, and the original article reports a data set on which linear regression failed to remove it [@janssen2023umfi]; features must be numeric and complete. Residualizing unconditionally gives features unrelated to the others a positive importance in small samples (Section \ref{sec:leak}). The estimates are signed and no evaluation function is forced to be non-negative, so the guarantees proved in the original article for an idealized evaluation function are not claimed for them; they are descriptive, without intervals or tests, and one five-fold split per data set was used in the examples. More than half of the rows of the Maternal Health Risk data repeat an earlier row and their origin is unknown; the group-aware analysis is valid under either reading, but the example supports no conclusion about the data. Agreement between the languages is established for learners with a unique solution on full-rank designs only (Section \ref{sec:parity}), and for a thresholded metric such as accuracy one observation with nearly tied class probabilities can be classified differently although the fitted probabilities agree (observed once, on a candidate data set, with probabilities agreeing within `r num("flip_prob", one(rd("04a_multiclass_pilot", "flips.csv")$largest_abs_probability_difference), "results/summary/04a_multiclass_pilot/flips.csv", how = "sci")`). With flexible learners the importance under a response independent of the features is not centred at zero, because the two models differ in their number of columns: in a small simulation its mean was `r num("null_r", nf("r", "null_p5", "baseline"), "results/summary/04c_null_forest/summary.csv", digits = 3)` in $R^2$ for the R built-in forest with five features, and `r num("null_r_padded", nf("r", "null_p5", "padded_reduced"), "results/summary/04c_null_forest/summary.csv", digits = 3)` when both models had the same number of columns, so small positive forest importances should not be read as evidence of information. Finally, the cost is $2pv$ model fits, and forest runtime was measured for small problems only.
 
 # Conclusions
 
@@ -355,10 +359,6 @@ Only the linear-regression variant is implemented. Dependence that is not linear
 
 The experiments, their configuration, the recorded results and the source of this manuscript are in \url{https://github.com/dsc-chiba-u/sharedimp-experiments}. The workflows run with Snakemake `r reg("snakemake", envv("host", "Snakemake"), "results/summary/01_environment/environment.csv")` [@molder2021snakemake] and Singularity `r reg("singularity", sub("^singularity version ", "", envv("host", "Singularity")), "results/summary/01_environment/environment.csv")` [@kurtzer2017singularity] inside container images pinned by digest; every number in this article is read from the recorded results when the manuscript is built. The reference UMFI code is not redistributed; it is fetched at the cited commits when the comparison is run. No new data were collected: the three public data sets are available from the UCI Machine Learning Repository under CC BY 4.0, and the prepared files, their checksums and the simulated data are in the repository.
 
-# Acknowledgements {-}
-
-TO BE COMPLETED BY THE AUTHOR (optional section).
-
 # Funding {-}
 
 TO BE COMPLETED BY THE AUTHOR.
@@ -369,7 +369,7 @@ TO BE COMPLETED BY THE AUTHOR.
 
 # Declaration of generative AI and AI-assisted technologies in the manuscript preparation process {-}
 
-TO BE COMPLETED BY THE AUTHOR. Draft for the author to confirm or rewrite: during the preparation of this work the author used Anthropic's Claude Code to develop the experiment workflows and to draft and revise the manuscript text; the author reviewed and edited the output and takes full responsibility for the content of the published article.
+During the preparation of this work the authors used Anthropic's Claude Code (Claude Fable) to implement the two packages and their tests, to develop and run the experiment workflows and analyses of the companion repository, and to draft and revise the text of this manuscript. The authors reviewed and edited the output as needed and take full responsibility for the content of the published article.
 
 # References {-}
 

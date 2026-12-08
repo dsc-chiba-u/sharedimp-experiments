@@ -42,16 +42,18 @@ LaTeX installation that has `elsarticle`.
   `numbers.csv` is that record. The build stops if a check file contains a
   failure or a figure is missing.
 - Figures are files of `results/figures/`, written by workflows 06 and 07.
-- Text marked `TO BE COMPLETED BY THE AUTHOR` (author details, funding,
-  declarations, support email) must not be filled in by guessing.
+- Text marked `TO BE COMPLETED BY THE AUTHOR` (funding, competing
+  interest) must not be filled in by guessing.
 - The main text is between the markers `MAIN-TEXT-START` and
   `MAIN-TEXT-END`; the word limit (4000) is checked on it.
-- Multiclass example: Maternal Health Risk with group-aware folds
+- Multiclass example (confirmed by the author): Maternal Health Risk with
+  group-aware folds; de-duplicated data as sensitivity analysis
   (`docs/maternal_duplicates.md`, `docs/multiclass_dataset_selection.md`).
 
 ## Before submission
 
-The list of what the author still has to decide, supply or verify is in
+What is done and what remains before submission: `docs/submission_checklist.md`.
+Details are in
 `docs/STATUS.md` ("To be decided or supplied by the author before
 submission"), `docs/manuscript_review.md` (sections 3 and 4) and `docs/softwarex_requirements.md` ("Not verified", "Open
 points").
