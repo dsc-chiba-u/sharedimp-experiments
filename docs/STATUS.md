@@ -444,5 +444,5 @@ what is not: `docs/submission_checklist.md`).
 
 ## Next
 
-`docs/submission_checklist.md`: proof-reading; submission files (cover letter, highlights
-if required). The releases and DOIs exist and are in the manuscript.
+`docs/submission_checklist.md`: proof-reading; upload, with a cover
+letter and highlights only if asked for. The releases and DOIs exist and are in the manuscript.

@@ -86,7 +86,10 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 ## To do
 
 1. [ ] **Final PDF**: rebuild with workflow 07; limits re-checked (`author_items` is 0 now); pages read by the authors.
-2. [ ] **Submission**: cover letter, highlights if required, upload.
+2. [ ] **Submission**: upload; cover letter and highlights only if the
+   submission system or the Guide for Authors asks for them (author's
+   decision, 2026-12-09; whether a cover letter is required was not
+   verified).
 
 Not done and not planned unless the authors want it: repeating the
 experiments with the released versions (no executable code differs from the
