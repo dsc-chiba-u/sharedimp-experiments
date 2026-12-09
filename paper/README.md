@@ -42,8 +42,8 @@ LaTeX installation that has `elsarticle`.
   `numbers.csv` is that record. The build stops if a check file contains a
   failure or a figure is missing.
 - Figures are files of `results/figures/`, written by workflows 06 and 07.
-- Text marked `TO BE COMPLETED BY THE AUTHOR` (funding, competing
-  interest) must not be filled in by guessing.
+- No text is marked `TO BE COMPLETED BY THE AUTHOR` any more (check
+  `author_items`); author facts are never filled in by guessing.
 - The main text is between the markers `MAIN-TEXT-START` and
   `MAIN-TEXT-END`; the word limit (4000) is checked on it.
 - Multiclass example (confirmed by the author): Maternal Health Risk with

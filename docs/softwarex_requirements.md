@@ -65,7 +65,7 @@ Nothing in this file is filled in from memory.
 | References | numbered, in order of citation; LaTeX: `elsarticle` with `elsarticle-num` | T | `elsarticle-num` via natbib |
 | LaTeX class | template: `\documentclass[preprint,12pt,a4paper]{elsarticle}` | T | `preprint, 3p` through `rticles::elsevier_article`, as in the earlier submission [P]; switching is a one-line change of `classoption` |
 | Acknowledgements | optional ("Optionally thank people and institutes you need to acknowledge") | T | no section (nothing to state; none in the earlier submission) |
-| Funding, competing interest, generative-AI declaration | not in the template; present as unnumbered sections after the conclusions in the earlier submission | P | same headings, in the same order; generative-AI declaration written from the actual use; funding and competing interest still "TO BE COMPLETED BY THE AUTHOR" (`docs/manuscript_review.md`, section 4) |
+| Funding, competing interest, generative-AI declaration | not in the template; present as unnumbered sections after the conclusions in the earlier submission | P | same headings, in the same order; generative-AI declaration written from the actual use; funding and competing interest in the wording of the earlier submissions, on the author's instruction (`docs/manuscript_review.md`, section 4) |
 | Review model | single anonymized | D | author names in the manuscript |
 | Open access | open-access journal with an article publishing charge | D | – |
 
@@ -130,9 +130,8 @@ take more pages; the word limit, which has priority, is met with a margin
    with earlier commits (`config/pins.env`); the releases differ from them
    in documentation, packaging metadata and release automation only, and
    the reproducibility statement says so.
-4. **Funding and competing interest** are the two statements still marked
-   in the text; authors, affiliation, emails and the generative-AI
-   declaration are settled (`docs/manuscript_review.md`, section 4).
+4. Authors, affiliation, emails, funding and the declarations are settled
+   (`docs/manuscript_review.md`, section 4).
 5. **Page count and layout.** The running text is at the six-page limit
    in the `3p` layout (see "Reading of the page limit") and well inside the
    word limit. The earlier submission was 8 pages in total with one figure;

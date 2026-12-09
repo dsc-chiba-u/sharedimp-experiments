@@ -361,11 +361,11 @@ The experiments, their configuration, the recorded results and the source of thi
 
 # Funding {-}
 
-TO BE COMPLETED BY THE AUTHOR.
+This work was supported by JSPS KAKENHI (grant numbers 23K11312, 24K02011, 24K21269, and 23K23933) and JST A-STEP (grant number JPMJTR25UJ) to K.T., and by the JSPS Program for Forming Japan's Peak Research Universities (J-PEAKS) Grant Number JPJS00420230002 to K.T. and H.N.
 
 # Declaration of competing interest {-}
 
-TO BE COMPLETED BY THE AUTHOR.
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 
 # Declaration of generative AI and AI-assisted technologies in the manuscript preparation process {-}
 

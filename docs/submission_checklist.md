@@ -49,7 +49,12 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 - [x] Declaration of generative AI: written from the actual use (packages
   and tests, experiment workflows and analyses, drafting and revising the
   text, with Claude Code).
+- [x] Funding: wording of the authors' earlier manuscripts (fbrglm, FbSQL),
+  on the corresponding author's instruction.
+- [x] Declaration of competing interest: standard sentence, same basis.
 - [x] Acknowledgements: no section (optional; nothing to state).
+- [x] Package metadata (one author, different maintainer address) is not
+  aligned with the manuscript, by the author's decision.
 
 ### Reproducibility
 
@@ -68,15 +73,6 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 
 ## Open: to be supplied or confirmed by the authors
 
-- [ ] **Funding** statement (`TO BE COMPLETED BY THE AUTHOR` in the text).
-  The sharedimp repositories contain no funding record; which grants of the
-  earlier manuscript apply to this work is not established.
-- [ ] **Declaration of competing interest** (`TO BE COMPLETED BY THE
-  AUTHOR`); needs the present facts for both authors.
-- [ ] Package metadata names one author and a different maintainer address
-  than the manuscript (`DESCRIPTION`, `CITATION.cff`, `pyproject.toml`).
-  Decide whether to align them before the releases; the package
-  repositories were not changed from here.
 - [ ] Proof-reading by the authors, including the reading of the UMFI
   article (`docs/manuscript_review.md`, section 1) and the wording of the
   generative-AI declaration.
@@ -89,8 +85,7 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 
 ## To do
 
-1. [ ] **Final PDF**: rebuild with workflow 07; no `TO BE COMPLETED` left
-   (`author_items` = 0); limits re-checked; pages read by the authors.
+1. [ ] **Final PDF**: rebuild with workflow 07; limits re-checked (`author_items` is 0 now); pages read by the authors.
 2. [ ] **Submission**: cover letter, highlights if required, upload.
 
 Not done and not planned unless the authors want it: repeating the

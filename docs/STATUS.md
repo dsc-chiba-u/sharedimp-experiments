@@ -333,18 +333,14 @@ sources in `docs/softwarex_requirements.md`.
 State on 2026-12-08 (final preparation; full list with what is done and
 what is not: `docs/submission_checklist.md`).
 
-1. **Funding and Declaration of competing interest: still
-   `TO BE COMPLETED BY THE AUTHOR`.** No record of funding exists in the
-   three sharedimp repositories, and which grants of the earlier
-   manuscript apply to this work was not confirmed; the competing-interest
-   statement needs the authors' confirmation of the present facts. Settled
-   (`docs/manuscript_review.md`, section 4): two authors (Koki Tsuyuzaki,
-   corresponding; Hiromu Nishiuchi, added on the corresponding author's
-   instruction), affiliation, contact and support email (C8), generative-AI
-   declaration; no Acknowledgements section. The package metadata
-   (`DESCRIPTION`, `CITATION.cff`, `pyproject.toml`) names only the first
-   author and a different maintainer address; the packages were not
-   changed.
+1. Authors, affiliation, emails, funding and declarations are settled
+   (`docs/manuscript_review.md`, section 4); no place in the manuscript is
+   marked `TO BE COMPLETED BY THE AUTHOR`. Funding and the
+   competing-interest statement use the wording of the authors' earlier
+   manuscripts (`../fbrglm/paper/`, `../FbSQL/paper/`), as instructed on
+   2026-12-09. The package metadata names only the first author and a
+   different maintainer address; by the author's decision it is not
+   aligned with the manuscript.
 2. Multiclass example: **decided by the author.** Maternal Health Risk,
    all 1014 rows, group-aware folds, is the main multiclass analysis; the
    de-duplicated data are the sensitivity analysis; the limitations state
@@ -448,6 +444,5 @@ what is not: `docs/submission_checklist.md`).
 
 ## Next
 
-`docs/submission_checklist.md`: funding and competing-interest statements
-from the authors; proof-reading; submission files (cover letter, highlights
+`docs/submission_checklist.md`: proof-reading; submission files (cover letter, highlights
 if required). The releases and DOIs exist and are in the manuscript.
