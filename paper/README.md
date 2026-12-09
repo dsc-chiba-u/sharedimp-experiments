@@ -15,8 +15,10 @@ Journal requirements and the sources they were taken from:
 bash scripts/07_manuscript.sh      # workflow/07_manuscript.smk
 ```
 
-writes `paper/manuscript.pdf` and `paper/manuscript.tex` (build products,
-git-ignored), the four figures of the paper
+writes `paper/manuscript.pdf` (tracked since 2026-12-09: commit it together
+with the source after every rebuild, so that the PDF in the repository is
+the one built from the committed source) and `paper/manuscript.tex` (build
+product, git-ignored like the other LaTeX files), the four figures of the paper
 (`results/figures/07_software_overview`, `07_fold_internal_effect`,
 `07_examples_importance`, `07_runtime`; 6.5 in wide, the width of the text
 block),
