@@ -11,6 +11,6 @@
 | `references_resolved` | undefined citations or cross-references in the LaTeX log | none | 0 | pass |
 | `bibliography_keys` | every cited key is in references.bib and every entry is cited | identical sets | 17 cited, 17 entries | pass |
 | `figure_files` | every included figure file exists | all | 4 of 4 | pass |
-| `author_items` | places marked 'TO BE COMPLETED BY THE AUTHOR' | reported only | 2 | reported |
+| `author_items` | places marked 'TO BE COMPLETED BY THE AUTHOR' | reported only | 0 | reported |
 | `overfull_boxes` | overfull horizontal boxes in the LaTeX log | reported only | 1 | reported |
 | `numbers` | values in the text read from results/ at build time (numbers.csv) | reported only | 85 | reported |
