@@ -22,9 +22,9 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 - [x] Every number in the text read from `results/` at build time
   (85 values, `results/summary/07_manuscript/numbers.csv`).
 - [x] Limits (workflow 07, `results/tables/07_manuscript_checks.md`):
-  3287 words (limit 4000); 6 pages of running text with figures and tables
+  3289 words (limit 4000); 6 pages of running text with figures and tables
   removed (limit 6, `preprint, 3p` layout); abstract 111 words; 6 keywords.
-- [x] 15 references, all cited, no unresolved citation or cross-reference;
+- [x] 17 references, all cited, no unresolved citation or cross-reference;
   bibliographic data checked against the sources
   (`docs/softwarex_requirements.md`).
 - [x] Limitations state that the origin of the repeated Maternal rows is
