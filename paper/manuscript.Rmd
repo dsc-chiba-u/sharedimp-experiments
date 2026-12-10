@@ -3,22 +3,30 @@ title: "sharedimp: Cross-validated ultra-marginal feature importance with fold-i
 author:
   - name: "Koki Tsuyuzaki"
     email: "koki.tsuyuzaki@gmail.com"
-    affiliation: chibaDSC
+    affiliation: "chibaDSC,riken"
     correspondingauthor: true
-    footnote: 1
   - name: "Hiromu Nishiuchi"
     email: "hiromunishiuchi@gmail.com"
-    affiliation: chibaDSC
+    affiliation: "chibaDSC,chuo"
 address:
   - code: chibaDSC
     organization: "Data Science Core, Chiba University"
-    addressline: "1-33 Yayoi-cho, Inage-ku"
+    addressline: "1-8-1 Inohana, Chuo"
     city: Chiba
-    postcode: "263-8522"
+    state: Chiba
+    postcode: "260-8670"
     country: Japan
-footnote:
-  - code: 1
-    text: "Also affiliated with the Omics AI Research Team, Advanced General Intelligence for Science Program (AGIS), RIKEN TRIP Headquarters, Wako, Japan."
+  - code: riken
+    organization: "Omics AI Research Team, Advanced General Intelligence for Science Program (AGIS), TRIP Headquarters, RIKEN"
+    addressline: "2-1 Hirosawa"
+    city: Wako
+    state: Saitama
+    postcode: "351-0198"
+    country: Japan
+  - code: chuo
+    organization: "Graduate School of Science and Engineering, Chuo University"
+    city: Tokyo
+    country: Japan
 abstract: |
   Ultra-marginal feature importance (UMFI) credits a feature with all the predictive information it carries about a response, including information that correlated features also carry. The reference code of its linear-regression variant, UMFI-LR, removes dependence between features using all rows and scores a fixed tree ensemble by out-of-bag error. `sharedimp` provides UMFI-LR as a cross-validated procedure in R (tidymodels) and Python (scikit-learn): dependence removal is fitted inside each training split, the models with and without a feature are scored on the same held-out rows, and learner, metric and splits are chosen by the user. Both packages implement one written specification and, for learners with a unique solution, agreed within pre-specified numerical tolerances.
 keywords:

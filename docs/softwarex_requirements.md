@@ -50,7 +50,7 @@ Nothing in this file is filled in from memory.
 | item | requirement | source | in the manuscript |
 |---|---|---|---|
 | Sections | five mandatory main sections, in this order: 1 Motivation and significance; 2 Software description (Software architecture; Software functionalities; Sample code snippets analysis, optional); 3 Illustrative examples; 4 Impact; 5 Conclusions. "Your paper will be returned or rejected if these are missing." | T | as required; the requested extra topics are subsections (validation in 3.1–3.3, limitations in 4.3) |
-| Front matter | title "Name of your software: then a short title"; authors with affiliations, addresses, email; abstract; keywords | T | yes; two authors with emails, one affiliation, footnote |
+| Front matter | title "Name of your software: then a short title"; authors with affiliations, addresses, email; abstract; keywords | T | yes; two authors with emails, three affiliations |
 | Abstract | "ca. 100 words" | T | 111 words (workflow 07 check) |
 | Keywords | maximum of six | T (Word template) | six |
 | Length | main text (sections 1–5) "maximum six (6) pages in total (excluding metadata, tables, figures, references) with a 4000-word limit (we ask that more priority is placed on the word limit versus the page count)" | T | 3289 words (check `main_text_words`); **6 pages** from the title to the end of section 5 when figures and tables are removed (check `text_only_pages`, see "Reading of the page limit"); with figures and tables the same text ends on page 10 of 11 |
@@ -83,7 +83,7 @@ cover letter, submission checklist).
 | Impact subsections | three | free | four (the fourth is Limitations, asked for by the reviewers of [P]) |
 | metadata table | C1–C8, placed before section 1 | "Required Metadata", before the text | same |
 | repository in C2 | one GitHub repository; a Zenodo DOI for the companion repository | GitHub only | two GitHub repositories, release `v0.1.0` and Zenodo DOI of each |
-| author block | three authors, emails, two affiliations, footnote | authors, affiliations, email | two authors (the first and third of [P]), emails, one affiliation, footnote as in [P] |
+| author block | three authors, emails, two affiliations, footnote | authors, affiliations, email | two authors (the first and third of [P]), emails, three affiliations as supplied by the corresponding author |
 | after the conclusions | Funding; Declaration of competing interest; Declaration of generative AI…; References | Acknowledgements (optional); References | Reproducibility and data availability; Funding; the two declarations; References |
 | length | 8 pages in total with one figure | 6 pages excluding metadata, tables, figures, references; 4000 words | see next section |
 

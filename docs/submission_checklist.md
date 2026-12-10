@@ -40,8 +40,9 @@ anything not confirmed is listed as open. Details: `docs/STATUS.md`,
 ### Author information
 
 - [x] Authors and order: Koki Tsuyuzaki (corresponding), Hiromu Nishiuchi.
-- [x] Affiliation (Data Science Core, Chiba University) and footnote with
-  the first author's second affiliation, as in the earlier manuscript.
+- [x] Affiliations as supplied by the corresponding author (2026-12-10):
+  Chiba University (a), RIKEN (b), Chuo University (c); Tsuyuzaki a,b;
+  Nishiuchi a,c.
 - [x] Contact emails; support email in C8.
 
 ### Declarations
