@@ -13,15 +13,13 @@ address:
     organization: "Data Science Core, Chiba University"
     addressline: "1-8-1 Inohana, Chuo"
     city: Chiba
-    state: Chiba
-    postcode: "260-8670"
+    postcode: "Chiba 260-8670"  # prefecture here: elsarticle prints city, postcode, state
     country: Japan
   - code: riken
     organization: "Omics AI Research Team, Advanced General Intelligence for Science Program (AGIS), TRIP Headquarters, RIKEN"
     addressline: "2-1 Hirosawa"
     city: Wako
-    state: Saitama
-    postcode: "351-0198"
+    postcode: "Saitama 351-0198"
     country: Japan
   - code: chuo
     organization: "Graduate School of Science and Engineering, Chuo University"
